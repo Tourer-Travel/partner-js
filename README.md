@@ -7,6 +7,8 @@
 
 # Tourer Travel Partner API - JavaScript / TypeScript
 
+[![CI](https://github.com/Tourer-Travel/partner-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Tourer-Travel/partner-js/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 JavaScript and TypeScript client for the Tourer Travel Partner API. It signs requests with HMAC-SHA256 and verifies webhook signatures. It has no runtime dependencies, ships ESM and CommonJS builds with type declarations, and needs Node.js 18 or later (global `fetch` and `node:crypto`).
 
 Status: 0.x release. Docs: https://docs.tourertravel.com
