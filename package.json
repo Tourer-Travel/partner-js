@@ -38,7 +38,7 @@
   "scripts": {
     "clean": "node scripts/clean.mjs",
     "build": "npm run clean && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && tsc -p tsconfig.types.json && node scripts/package-markers.mjs",
-    "test": "node scripts/clean.mjs .test-build && tsc -p tsconfig.test.json && node --test .test-build/tests/",
+    "test": "node scripts/clean.mjs .test-build && tsc -p tsconfig.test.json && node scripts/run-tests.mjs",
     "prepublishOnly": "npm run build && npm test"
   },
   "devDependencies": {
